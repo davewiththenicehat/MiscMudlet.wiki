@@ -1,0 +1,1 @@
+To enter a virtual environment `source ./evenv/bin/activate` or `source /home/dave/muddev/evenv/bin/activate`
